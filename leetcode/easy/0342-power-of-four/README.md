@@ -50,24 +50,56 @@ Output: true
 
 **Language:** C++  
 **Runtime:** 0 ms (beats 100.00%)  
-**Memory:** 8 MB (beats 9.01%)  
-**Submitted:** 2027-01-02T04:39:04.989Z  
+**Memory:** 7.8 MB (beats 37.77%)  
+**Submitted:** 2027-01-02T05:27:21.169Z  
 
 ```cpp
+ur(int n) {
+//         if(n<=0) return false;
+//         if(n==1) return true;
+//         return (n%4 == 0) && isPowerOfFour(n/4);
+//     }
+// };
 
 
 
 
-class Solution {
+
+
+
+
+
+
+
+
+// class Solution {
+// public:
+//     bool isPowerOfFour(int n) {
+//        return n>0 && (1073741824 % n == 0);
+//     }
+// };
+
+
+// yha pr 15 test cases fail honge jo ki 2 se divisible hai but 4 se nahi
+
+
+
+
+
+
+
+
+
+
+
+
+
+class Solution {
 public:
-    bool isPowerOfFour(int n) {
-        if(n<=0) return false;
-        if(n==1) return true;
-        return (n%4 == 0) && 
-    }
-        isPowerOfFour(n/4);
+    bool isPowerOfFour(int n) {
+        return n > 0 && (n & (n - 1)) == 0 && (n % 3 == 1);
+    }
 };
-
 ```
 
 ---
