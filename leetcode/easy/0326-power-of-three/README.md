@@ -52,22 +52,25 @@ Explanation: There is no x where 3x = (-1).
 ## Solution
 
 **Language:** C++  
-**Runtime:** 15 ms (beats 32.20%)  
-**Memory:** 8.7 MB (beats 72.30%)  
-**Submitted:** 2027-01-02T04:18:44.685Z  
+**Runtime:** 12 ms (beats 62.81%)  
+**Memory:** 8.6 MB (beats 91.26%)  
+**Submitted:** 2027-01-02T04:22:07.452Z  
 
 ```cpp
-class Solution {
-public:
-    bool isPowerOfThree(int n) {
-        if(n<=0) return false;
-        while(n % 3 == 0){
-            n = n / 3;
 
-        }
-        return n==1;
-    }
+
+
+class Solution {
+public:
+    bool isPowerOfThree(int n) {
+        if(n<=0) return false;
+        if(n == 1) return true;
+        
+        return (n%3 == 0) && isPowerOfThree(n/3);
+    }
+    
 };
+
 ```
 
 ---
