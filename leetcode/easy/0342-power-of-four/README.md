@@ -50,20 +50,24 @@ Output: true
 
 **Language:** C++  
 **Runtime:** 0 ms (beats 100.00%)  
-**Memory:** 7.7 MB (beats 67.36%)  
-**Submitted:** 2027-01-02T04:36:18.148Z  
+**Memory:** 8 MB (beats 9.01%)  
+**Submitted:** 2027-01-02T04:39:04.989Z  
 
 ```cpp
-class Solution {
+
+
+
+
+class Solution {
 public:
-    bool isPowerOfFour(int n) {
-        if(n<=0) return false;
-        while(n%4 == 0){
-            n = n/4;
-        }
-        return n==1;
-    }
+    bool isPowerOfFour(int n) {
+        if(n<=0) return false;
+        if(n==1) return true;
+        return (n%4 == 0) && 
+    }
+        isPowerOfFour(n/4);
 };
+
 ```
 
 ---
